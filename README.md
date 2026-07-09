@@ -2,6 +2,9 @@
 
 A tool for visualizing attention patterns in BERT, RoBERTa, DistilBERT, and TinyBERT models.
 
+## Credits
+Originally built by the [Team-Lasso](https://github.com/Team-Lasso) (Undergraduate students at Stony Brook University).
+
 ## Project Structure
 
 - `frontend/`: React application with Vite for the UI
